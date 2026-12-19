@@ -12,8 +12,11 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 
 ## 🧾 Program
 
-Add code here
+<img width="670" height="672" alt="image" src="https://github.com/user-attachments/assets/491f30e7-3aeb-4408-809f-45b2f6a1ccaf" />
 
 ## Output
+<img width="643" height="550" alt="image" src="https://github.com/user-attachments/assets/c2e7e38a-cedd-4c0e-9cde-89d94d1980cc" />
+
 
 ## Result
+Thus, the NumPy program to delete the second column from a given 2D array and insert a new column at the same position using np.delete() and np.insert() was written and executed successfully.
